@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react'
-import { FaInstagram, FaLinkedin, FaFacebook } from 'react-icons/fa'
+import { FaInstagram, FaLinkedin } from 'react-icons/fa'
 import { MdEmail, MdPhone } from 'react-icons/md'
 import './App.css'
 
