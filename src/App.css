@@ -1,0 +1,186 @@
+.app-container {
+  width: 100vw;
+  height: 100vh;
+  background-color: #050505; /* Solid dark background */
+  position: relative;
+  overflow: hidden; /* Ensure page isn't scrollable */
+}
+
+/* Navbar styling to hold the logo with good spacing */
+.navbar {
+  height: 120px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 0 4rem; /* Generous spacing on the sides */
+  box-sizing: border-box;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 10;
+}
+
+.brand-logo {
+  height: 90px; /* Increased logo size */
+  width: auto;
+  object-fit: contain;
+}
+
+/* The blur overlay covers the rest of the screen below the navbar */
+.blur-overlay {
+  position: absolute;
+  top: 120px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start; /* Shift content up */
+  padding-top: 10vh; /* Adjust how far up the timer sits */
+}
+
+.title {
+  font-size: 5rem;
+  font-weight: 800;
+  color: white;
+  margin-bottom: 4rem;
+  text-shadow: 0 8px 30px rgba(0, 0, 0, 0.8);
+  letter-spacing: -0.02em;
+}
+
+.timer-container {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.time-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.2rem;
+  width: 140px; /* Fixed width so boxes don't fluctuate when numbers change */
+}
+
+.time-value {
+  background: linear-gradient(180deg, #2a2a2a 0%, #111111 100%);
+  border: 1px solid #333;
+  border-radius: 16px;
+  width: 100%;
+  padding: 3rem 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 6rem;
+  font-weight: 700;
+  color: #d6f303; /* Restored previous green color */
+  font-variant-numeric: tabular-nums; /* Prevents text shifting */
+  line-height: 1;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6), inset 0 2px 0 rgba(255, 255, 255, 0.05);
+  position: relative;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+/* The flip-clock horizontal split line */
+.time-value::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: rgba(0, 0, 0, 0.8);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.time-label {
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+  color: #888888;
+  margin-top: 0;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    height: 90px;
+    padding: 0 1.5rem;
+    justify-content: center; /* Center logo on smaller screens */
+  }
+  
+  .brand-logo {
+    height: 60px; /* Scale down logo slightly */
+  }
+
+  .blur-overlay {
+    top: 90px; 
+    padding-top: 5vh;
+  }
+  
+  .title {
+    font-size: 2.5rem;
+    margin-bottom: 2.5rem;
+  }
+  
+  .timer-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Switch to 2x2 grid for mobile */
+    gap: 1.2rem;
+    width: 85%;
+    max-width: 380px;
+  }
+  
+  .time-box {
+    width: 100%;
+    gap: 0.8rem;
+  }
+  
+  .time-value {
+    font-size: 3.5rem;
+    padding: 2rem 0;
+  }
+  
+  .time-label {
+    font-size: 0.8rem;
+    letter-spacing: 0.15em;
+  }
+  
+  .footer-socials {
+    bottom: 20px;
+    gap: 1.5rem;
+  }
+  
+  .social-icon {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+/* Footer Socials Styling */
+.footer-socials {
+  position: absolute;
+  bottom: 40px;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2.5rem;
+  z-index: 20;
+}
+
+.social-icon {
+  width: 28px;
+  height: 28px;
+  color: #888888; /* Gray icons */
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.social-icon:hover {
+  color: #ffffff;
+  transform: translateY(-3px);
+}
