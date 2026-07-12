@@ -150,7 +150,7 @@
   }
   
   .footer-socials {
-    bottom: 20px;
+    bottom: 50px; /* Shifted higher up for mobile */
     gap: 1.5rem;
   }
   
@@ -163,7 +163,7 @@
 /* Footer Socials Styling */
 .footer-socials {
   position: absolute;
-  bottom: 40px;
+  bottom: 80px; /* Shifted higher up */
   left: 0;
   width: 100%;
   display: flex;
