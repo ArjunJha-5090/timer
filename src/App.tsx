@@ -44,7 +44,7 @@ function App() {
 
       {/* Blurred content area */}
       <div className="blur-overlay">
-        <h1 className="title">Launching Soon</h1>
+        <h1 className="title">Site goes live in..</h1>
         <div className="timer-container">
           <div className="time-box">
             <span className="time-value">{String(timeLeft.days).padStart(2, '0')}</span>
