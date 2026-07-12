@@ -40,7 +40,7 @@
   flex-direction: column;
   align-items: center;
   justify-content: flex-start; /* Shift content up */
-  padding-top: 10vh; /* Adjust how far up the timer sits */
+  padding-top: 4vh; /* Reduced space between navbar and text */
 }
 
 .title {
@@ -118,7 +118,7 @@
 
   .blur-overlay {
     top: 90px; 
-    padding-top: 5vh;
+    padding-top: 2vh; /* Reduced space for mobile */
   }
   
   .title {
