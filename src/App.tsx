@@ -4,7 +4,7 @@ import { MdEmail, MdPhone } from 'react-icons/md'
 import './App.css'
 
 function App() {
-  const targetDate = new Date('2026-07-13T17:00:00').getTime();
+  const targetDate = new Date('2026-07-13T19:00:00').getTime();
   
   const [timeLeft, setTimeLeft] = useState({
     days: 0,
